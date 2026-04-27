@@ -1,0 +1,10 @@
+Pillow
+qrcode
+gTTS
+aiohttp
+telethon
+pytgcalls
+yt-dlp
+ffmpeg-python
+edge-tts
+openai
